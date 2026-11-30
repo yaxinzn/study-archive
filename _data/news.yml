@@ -1,5 +1,7 @@
 # Auto-generated from first appearance in _data/reading.yml and git commit history.
 # Reading paper dates are derived from the first commit where each PDF appears in _data/reading.yml.
+- date: "2026-11-30"
+  title: "Reading: add/update Berger_Ofek_JFE_1995.pdf"
 - date: "2026-11-29"
   title: "Reading: add/update Goncharov_Ioannidou_Schmalz_JF_2023.pdf"
 - date: "2026-11-28"

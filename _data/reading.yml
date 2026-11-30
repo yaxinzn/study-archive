@@ -22907,3 +22907,13 @@
     Small profits are also associated with higher inflation and lower short-term interest rates
     conditional on the paper's models. The evidence supports central-bank profit concerns, but does not
     establish a causal effect of loss avoidance on monetary policy.
+- title: "Berger & Ofek (JFE, 1995) - Diversification's Effect on Firm Value"
+  file: "https://www.dropbox.com/scl/fi/y2g1zaegut4p80ti4lnir/Berger_Ofek_JFE_1995.pdf?rlkey=prgdi5xcxq816f8o64p7p6edy&dl=0"
+  desc: >-
+    Berger and Ofek value each business segment using industry multiples from single-segment firms, then
+    compare the sum with the diversified firm's observed value. In their 1986-1991 sample, the
+    controlled discount ranges from 0.127 to 0.152 log points across asset, sales, and EBIT benchmarks.
+    Related diversification carries a smaller discount under the asset and sales benchmarks. Investment
+    in low-opportunity industries and the presence of negative-cash-flow divisions are associated with
+    lower valuations. Additional borrowing and tax savings offer modest offsets. Selection into
+    diversification limits the causal interpretation.
