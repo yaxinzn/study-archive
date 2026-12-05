@@ -22950,3 +22950,11 @@
     Over time, even startups with substantial funding or at least 200 employees increasingly remained
     private. The authors examine how access to private capital and founders’ control over exit decisions
     can help explain the decline in IPOs.
+- title: "Abadie & Imbens (ECMA, 2008) - On the Failure of the Bootstrap for Matching Estimators"
+  file: "https://www.dropbox.com/scl/fi/wan0kkzsiz1j9u4ph459q/Abadie_Imbens_ECMA_2008.pdf?rlkey=kn8l861rr744eraigo4b2yhtj&dl=0"
+  desc: >-
+    Why can ordinary bootstrap standard errors fail even when a matching estimator is unbiased and
+    asymptotically normal? In a nearest-neighbour matching example, Abadie and Imbens show that
+    resampling changes how often each control observation serves as a match. With a fixed number of
+    neighbours, the resulting bootstrap variance can be too high or too low, depending on the ratio of
+    treated to control observations.
