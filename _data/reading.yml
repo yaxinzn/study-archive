@@ -22958,3 +22958,15 @@
     resampling changes how often each control observation serves as a match. With a fixed number of
     neighbours, the resulting bootstrap variance can be too high or too low, depending on the ratio of
     treated to control observations.
+- title: "Chioda, Gertler, Higgins, and Medina (JFE, 2027) - FinTech lending to borrowers with no credit history"
+  file: "https://www.dropbox.com/scl/fi/24hy61qb0wlscn8ci558v/Chioda_Gertler_Higgins_Medina_JFE_2027.pdf?rlkey=aewbaoo4fv3cg5aveek5xe7kf&dl=0"
+  desc: >-
+    This note summarizes how alternative data can support lending to borrowers without conventional
+    credit scores. Using 146,036 RappiCard accounts in Mexico, the paper compares XGBoost models that
+    predict default, profits, and individual profit components. Within a holdout sample of historically
+    approved borrowers, including delivery-platform transactions raises the default model's AUC from
+    0.654 to 0.791 and its profit-maximizing approval rate from 49.5% to 69.4%. Direct profit prediction
+    approves fewer borrowers (61.0%) without a statistically significant increase in total profits
+    relative to the full default model. The notes explain data construction, profit accounting, approval
+    thresholds, all six main tables, transaction-history and demographic heterogeneity, robustness, and
+    the distinction between predictive screening, lender profits, and borrower welfare.
