@@ -9,6 +9,46 @@ hero_desc: Recall the research question, explain the design and check the eviden
 
 <!-- paper-recall:1 -->
 
+<script>
+(function () {
+  // The shared layout can put its navigation above or below this page.
+  function cleanPath(path) {
+    return path.replace(/\/index\.html$/i, '').replace(/\/+$/, '');
+  }
+  const currentRoot = cleanPath(location.pathname).replace(/\/reading$/i, '');
+  const roots = new Set([currentRoot, '/study-archive', '']);
+
+  function removeArchiveLinks() {
+    for (const link of document.querySelectorAll('a[href]')) {
+      if (link.closest('#readingPage')) continue;
+      const name = (link.textContent.trim() || link.getAttribute('aria-label') || '')
+        .replace(/\s+/g, ' ').trim().toLowerCase();
+      if (name !== 'study cycles' && name !== 'updates') continue;
+      if (link.origin !== location.origin && link.origin !== 'https://yaxinzn.github.io') continue;
+      const path = cleanPath(link.pathname);
+      const matches = name === 'study cycles' ? roots.has(path)
+        : path.endsWith('/updates') && roots.has(path.slice(0, -8));
+      if (!matches) continue;
+
+      let box = link.parentElement;
+      link.remove();
+      // Remove only empty wrappers. Preserve other links, headings and controls.
+      while (box && box.matches('li, ul, ol, nav, [role="navigation"], span, div, p')
+          && !box.children.length && /^[\s·|•/–—-]*$/.test(box.textContent)) {
+        const parent = box.parentElement;
+        box.remove();
+        box = parent;
+      }
+    }
+  }
+  removeArchiveLinks();
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', removeArchiveLinks, { once: true });
+  }
+  window.addEventListener('load', removeArchiveLinks, { once: true });
+})();
+</script>
+
 <style>
 :root{
   --reading-green:#0f3d2e;
