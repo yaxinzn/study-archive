@@ -1,11 +1,13 @@
 ---
 layout: reading
-title: Paper Reading
+title: Paper Recall
 permalink: /reading/
-hero_title: Paper Reading
-hero_subtitle: Quick notes (high-signal)
-hero_desc: Short, structured notes that prioritize identification logic, variable construction, and replication hooks.
+hero_title: Paper Recall
+hero_subtitle: Literature practice
+hero_desc: Recall the research question, explain the design and check the evidence against your notes.
 ---
+
+<!-- paper-recall:1 -->
 
 <style>
 :root{
@@ -698,235 +700,6 @@ body{
   line-height:1.4;
 }
 
-/* Study games */
-.reading-study-view{
-  max-width:900px;
-  margin:0 auto;
-}
-.reading-study-hero{
-  display:flex;
-  gap:16px;
-  justify-content:space-between;
-  align-items:flex-start;
-  margin:16px 0 16px 0;
-  padding:16px 18px;
-  border-left:4px solid var(--reading-green);
-}
-.reading-study-title{
-  margin:0;
-  color:var(--reading-text);
-  font-size:22px;
-  font-weight:900;
-  line-height:1.22;
-}
-.reading-study-copy{
-  margin:6px 0 0 0;
-  max-width:680px;
-  color:var(--reading-muted);
-  line-height:1.55;
-}
-.reading-game-setup{
-  padding:15px;
-  margin:0 0 14px 0;
-}
-.reading-game-setup-grid{
-  display:grid;
-  grid-template-columns:minmax(0,1fr) 170px 130px auto;
-  gap:10px;
-  align-items:end;
-}
-.reading-game-deck-status{
-  min-height:40px;
-  padding:10px 12px;
-  border:1px solid rgba(0,0,0,.08);
-  border-radius:10px;
-  background:var(--reading-green-softer);
-  color:var(--reading-muted);
-  font-size:13px;
-  line-height:1.4;
-}
-.reading-game-mode-note{
-  margin:10px 0 0 0;
-  color:var(--reading-muted);
-  font-size:13px;
-  line-height:1.45;
-}
-.reading-game-panel{
-  padding:15px;
-}
-.reading-game-status-row{
-  display:grid;
-  grid-template-columns:minmax(0,1fr) 150px;
-  gap:12px;
-  align-items:center;
-  margin-bottom:12px;
-}
-.reading-game-progress-shell{
-  height:8px;
-  overflow:hidden;
-  border-radius:999px;
-  background:rgba(0,0,0,.07);
-}
-.reading-game-progress-fill{
-  width:0%;
-  height:100%;
-  background:var(--reading-green);
-  transition:width .18s ease;
-}
-.reading-game-score{
-  color:var(--reading-muted);
-  font-size:13px;
-  font-weight:760;
-  text-align:right;
-}
-.reading-game-card{
-  min-height:235px;
-  padding:18px;
-  background:linear-gradient(180deg, #fff 0%, rgba(15,61,46,.025) 100%);
-}
-.reading-game-prompt{
-  color:var(--reading-green);
-  font-size:12px;
-  font-weight:900;
-  letter-spacing:.02em;
-  text-transform:uppercase;
-}
-.reading-game-question{
-  margin:10px 0 0 0;
-  color:var(--reading-text);
-  font-size:20px;
-  font-weight:880;
-  line-height:1.42;
-}
-.reading-game-question.is-note{
-  font-size:16px;
-  font-weight:650;
-  color:rgba(17,24,39,.86);
-}
-.reading-game-options{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:9px;
-  margin-top:16px;
-}
-.reading-game-option{
-  min-height:46px;
-  padding:10px 12px;
-  text-align:left;
-  line-height:1.35;
-  overflow-wrap:anywhere;
-}
-.reading-game-option.is-correct{
-  border-color:var(--reading-green);
-  background:var(--reading-green-soft);
-  color:var(--reading-green);
-}
-.reading-game-option.is-wrong{
-  border-color:rgba(180,0,0,.28);
-  background:rgba(180,0,0,.055);
-  color:#7f1d1d;
-}
-.reading-game-option:disabled,
-.reading-game-control:disabled{
-  cursor:default;
-  opacity:.50;
-  transform:none;
-}
-.reading-game-answer{
-  margin-top:16px;
-  padding:12px;
-  border:1px solid rgba(0,0,0,.08);
-  border-radius:12px;
-  background:#fff;
-}
-.reading-game-answer-title{
-  margin:0 0 8px 0;
-  color:var(--reading-text);
-  font-size:14px;
-  font-weight:900;
-}
-.reading-game-answer-row{
-  display:grid;
-  grid-template-columns:94px minmax(0,1fr);
-  gap:8px;
-  margin:6px 0;
-  color:rgba(17,24,39,.82);
-  font-size:13px;
-  line-height:1.4;
-}
-.reading-game-answer-row strong{
-  color:rgba(17,24,39,.66);
-}
-.reading-game-answer-row a{
-  overflow-wrap:anywhere;
-}
-.reading-game-answer-row.is-long{
-  grid-template-columns:1fr;
-  gap:3px;
-  margin-top:9px;
-}
-.reading-game-answer-row.is-long span{
-  display:block;
-  padding:9px 10px;
-  border:1px solid rgba(0,0,0,.06);
-  border-radius:10px;
-  background:rgba(15,61,46,.025);
-  line-height:1.58;
-}
-.reading-game-controls{
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px;
-  margin-top:14px;
-}
-.reading-game-control{
-  min-height:38px;
-  padding:8px 11px;
-  font-size:13px;
-}
-.reading-game-control.is-primary{
-  border-color:var(--reading-green);
-  background:var(--reading-green);
-  color:#fff;
-}
-.reading-game-feedback{
-  min-height:22px;
-  margin-top:10px;
-  color:var(--reading-muted);
-  font-size:13px;
-  line-height:1.45;
-}
-.reading-game-feedback.is-good{
-  color:var(--reading-green);
-  font-weight:760;
-}
-.reading-game-feedback.is-bad{
-  color:#7f1d1d;
-  font-weight:760;
-}
-.reading-game-result{
-  margin-top:14px;
-  padding:13px;
-  background:var(--reading-green-softer);
-}
-.reading-game-result-title{
-  margin:0 0 6px 0;
-  color:var(--reading-text);
-  font-weight:900;
-}
-.reading-game-result-copy{
-  margin:4px 0 0 0;
-  color:var(--reading-muted);
-  font-size:13px;
-  line-height:1.45;
-}
-.reading-game-missed-list{
-  margin:8px 0 0 20px;
-}
-.reading-game-missed-list li{
-  margin:5px 0;
-}
-
 @media (max-width:980px){
   .reading-content-grid{
     grid-template-columns:1fr;
@@ -1009,6 +782,113 @@ body{
     gap:2px;
   }
 }
+
+/* Paper Recall */
+#readingStudyView{
+  --ink:#123f35; --text:#1e302d; --sub:#536861; --line:#d9e3dd;
+  --light:#f0f6ef; --paper:#fff; --bad:#963d24;
+  --serif:Georgia, "Times New Roman", serif;
+  max-width:986px; margin:0 auto; padding:14px 2px 34px; color:var(--text);
+  font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  overflow-wrap:anywhere; text-align:left;
+}
+#readingPage [hidden]{display:none!important}
+#readingStudyView :is(h1,h2,h3,p,ol){margin:0;padding:0;border:0;letter-spacing:normal;text-transform:none;line-height:1.45}
+#readingStudyView :is(h1,h2){font:normal 26px/1.19 var(--serif);color:var(--ink);letter-spacing:-.02em}
+#readingStudyView h1{font-size:clamp(31px,4.3vw,45px);letter-spacing:-.036em}
+#readingStudyView h3{font-size:14px;font-weight:650;margin:22px 0 8px}
+#readingStudyView :is(a,button,input,textarea){font:inherit;letter-spacing:normal;text-transform:none;box-shadow:none}
+#readingStudyView :is(a,button.pr-link){color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;font-size:14px;font-weight:600}
+#readingStudyView :is(button,input,textarea){appearance:none;margin:0;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--text);padding:10px 14px;height:auto;min-width:0;max-width:100%}
+#readingStudyView button{cursor:pointer;font-weight:600;font-size:14px;line-height:1.4;white-space:normal;transition:background .15s}
+#readingStudyView button:disabled{cursor:default}
+#readingStudyView :is(a,button,input,textarea):focus-visible,#prModes label:has(input:focus-visible){outline:3px solid #d68f35;outline-offset:3px}
+#readingStudyView [tabindex="-1"]:focus{outline:none}
+#readingStudyView button:hover:not(:disabled),#readingStudyView button[aria-pressed="true"]{background:var(--light);color:var(--ink);border-color:#6b9280}
+#readingStudyView button.pr-primary{background:var(--ink);border-color:var(--ink);color:white;padding:12px 20px}
+#readingStudyView button.pr-primary:hover:not(:disabled){background:#245c4c;color:#fff}
+#readingStudyView button.pr-primary:disabled{background:#e6ede9;color:#52645e;border-color:#e6ede9}
+#readingStudyView .pr-small{font-size:13px;color:var(--sub);line-height:1.5}
+.pr-top,.pr-between,.pr-intro,.pr-brand,.pr-actions{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pr-top{padding:0 0 15px}
+.pr-brand{font:600 25px/1.2 var(--serif);color:var(--ink);letter-spacing:-.04em;gap:10px}
+#readingStudyView .pr-link{border:1px solid var(--line);border-radius:9px;background:white;padding:8px 13px;text-decoration:none}
+#readingStudyView .pr-link:hover{border-color:var(--ink);text-decoration:underline}
+.pr-intro{padding:15px 32px;min-height:153px;background:#eaf2e8;border:1px solid #dae6d8;border-radius:17px;color:var(--ink);margin-bottom:20px}
+#readingStudyView .pr-intro p{max-width:490px;margin-top:9px;font-size:16px;color:#395a4e}
+.pr-art{width:26%;flex-shrink:0;max-width:248px}
+.pr-grid{display:grid;grid-template-columns:minmax(0,1.48fr) minmax(315px,1fr);gap:20px;align-items:start}
+.pr-box{padding:24px;border-radius:16px;background:var(--paper);border:1px solid var(--line);box-shadow:0 4px 14px #14352605;min-width:0}
+#prModes{display:grid;gap:5px;margin-top:14px}
+#prModes label{display:flex;align-items:center;position:relative;gap:13px;padding:10px 12px;margin:0;cursor:pointer;border:1px solid transparent;border-radius:11px;text-align:left}
+#prModes label:hover{background:#f6f9f6}
+#prModes label.pr-on{border-color:#739682;background:var(--light)}
+#prModes label strong{font-size:15px;color:var(--ink);font-weight:650}
+#prModes label span{display:block}
+#prModes label>span:nth-child(2){flex:1}
+#prModes .pr-icon{display:grid;place-items:center;background:#f3f6f4;color:var(--ink);width:36px;height:36px;flex-shrink:0;border-radius:9px}
+#prModes .pr-on .pr-icon{background:var(--ink);color:white}
+#prModes input[type="radio"]{padding:0;width:16px;height:16px;border-radius:50%;border:1px solid #99aca1;flex-shrink:0;cursor:pointer;outline:none}
+#prModes input[type="radio"]:checked{border:5px solid var(--ink);background:white}
+#readingStudyView #prSelection{margin:10px 0 16px}
+#prScope{display:grid;gap:6px}
+#prScope button{display:flex;justify-content:space-between;align-items:center;font-weight:500;padding:9px 12px}
+#prScope button b{font-weight:600;font-variant-numeric:tabular-nums}
+#prScope button::before{content:'';width:8px;height:8px;background:#67927a;border-radius:50%;margin-right:10px}
+#prScope button[data-scope=due]::before{background:#cf8a3e}
+#prScope button[data-scope=missed]::before{background:#bd6d59}
+#prScope button b{margin-left:auto}
+#prScope button[aria-pressed=true]{font-weight:650}
+.pr-count{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+#readingStudyView .pr-count button{padding:8px 2px}
+#readingStudyView #prStart{width:100%;margin:22px 0 10px;min-height:48px;font-size:16px}
+#prStorage{padding:18px 4px 0;text-align:center}
+#prRun,#prResult{max-width:820px;margin:12px auto}
+.pr-status{font-size:14px;color:var(--ink);flex-wrap:wrap}
+#prBar{appearance:none;border:0;border-radius:6px;background:#e2ebe5;width:100%;height:6px;display:block;margin:12px 0 20px;overflow:hidden;accent-color:var(--ink)}
+#prBar::-webkit-progress-bar{background:#e2ebe5}
+#prBar::-webkit-progress-value{background:var(--ink)}
+#readingStudyView .pr-card{padding:clamp(18px,4vw,38px)}
+#readingStudyView .pr-card h2{font-size:clamp(26px,3.5vw,36px);line-height:1.25}
+#readingStudyView .pr-card .pr-overline{font-size:12px;color:#426757;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+#readingStudyView .pr-card .pr-body,#readingStudyView #prQuestion.pr-note{font:400 17px/1.65 var(--serif);letter-spacing:0;color:var(--text)}
+#prInputs{margin-top:22px;display:grid;gap:12px}
+#prInputs:empty,#prResponse:empty,#prReview:empty{display:none}
+#prInputs label{font-size:14px;font-weight:600;line-height:1.5;color:var(--ink);display:block}
+#prInputs textarea{display:block;width:100%;resize:vertical;margin-top:5px;min-height:62px;font-size:15px;font-weight:400;line-height:1.4}
+#prInputs textarea::placeholder{color:#697b74}
+#prInputs textarea:read-only{background:#f8faf9}
+#prInputs button{display:flex;align-items:baseline;gap:12px;text-align:left;line-height:1.55;padding:13px 15px;font-size:15px;font-weight:500}
+#prInputs button b{color:var(--sub);font-size:13px}
+#prInputs .pr-right{background:#e8f3e8;color:var(--ink);border-color:#689477}
+#prInputs .pr-wrong,#readingStudyView button.pr-wrong{background:#fff4ed;color:var(--bad);border-color:#dfb49f}
+#readingStudyView .pr-passage{font:20px/2.05 var(--serif)}
+#prInputs input.pr-gap{display:inline-block;margin:0 3px;padding:4px 7px;background:#fafbf9;border:0;border-bottom:2px solid #789483;border-radius:4px;font:17px/1.4 var(--serif);width:8.5em}
+#prInputs input.pr-gap.pr-right{border-color:#226443;background:#e8f3e8}
+#prInputs input.pr-gap.pr-wrong{border-color:#b45334;background:#fff0e6}
+#prResponse{margin-top:20px;font-weight:600;color:var(--ink)}
+#prResponse.pr-wrong{color:var(--bad)}
+#prReference{background:#f4f7f3;border-radius:12px;margin-top:14px;padding:18px 20px;color:var(--text)}
+#prReference strong{color:var(--ink);font-size:17px}
+#readingStudyView #prReference p{line-height:1.6;margin:7px 0;white-space:pre-line}
+#prReference h3{margin-top:13px}
+.pr-actions{justify-content:flex-start;flex-wrap:wrap;margin-top:22px}
+#readingStudyView #prSummary{margin:10px 0}
+#readingStudyView #prReview{padding:6px 0 0 22px;margin-top:20px;border-top:1px solid var(--line)}
+#prReview li{margin-top:10px}
+@media(max-width:770px){
+ .pr-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+ .pr-box{padding:18px}
+ .pr-intro{padding:20px;min-height:0;margin-bottom:14px}
+ .pr-art{display:none}
+ #prModes label{gap:10px;padding:9px}
+ .pr-brand{font-size:21px;gap:7px}
+ .pr-brand svg{width:26px}
+ #readingStudyView .pr-link{padding:7px 9px;font-size:13px}
+ #readingStudyView #prInputs textarea{font-size:16px}
+}
+@media(max-width:400px){#prModes .pr-icon{display:none}.pr-brand svg{display:none}}
+
 </style>
 
 <div class="reading-page" id="readingPage">
@@ -1017,12 +897,12 @@ body{
   <div class="reading-library-view" id="readingLibraryView">
     <section class="reading-hero">
       <div>
-        <h1 class="reading-hero-title">Paper Reading &amp; Quick Notes</h1>
-        <p class="reading-hero-copy">Search the library, narrow by journal/year/author initials, open PDFs quickly, and turn the current results into a practice deck.</p>
+        <h1 class="reading-hero-title">Paper library</h1>
+        <p class="reading-hero-copy">Filter the library, then start a test using these papers.</p>
       </div>
       <div class="reading-hero-actions">
         <a class="reading-soft-btn" href="#readingFilters">Find papers</a>
-        <a class="reading-primary-btn" id="readingOpenGames" href="#study-games">Practice papers</a>
+        <a class="reading-primary-btn" id="readingOpenGames" href="#study-games">Practice these papers →</a>
       </div>
     </section>
 
@@ -1048,7 +928,7 @@ body{
       <div class="reading-panel-head">
         <div>
           <h2 class="reading-panel-title">Find papers</h2>
-          <p class="reading-panel-note">Use search for broad keywords; use initials, year, and journal for precise review sets. The practice mode uses exactly the filtered results.</p>
+          <p class="reading-panel-note">Search by keyword, author initials, year or journal. Each test uses matching papers with enough information.</p>
         </div>
         <button id="readingResetFilters" class="reading-secondary-btn" type="button">Clear all</button>
       </div>
@@ -1096,6 +976,7 @@ body{
 
       <div class="reading-active-filters" id="readingActiveFilters" hidden></div>
       <div class="reading-count" id="readingCount"></div>
+      <a class="reading-primary-btn" style="margin-top:12px" href="#study-games">Practice these papers →</a>
       <div class="reading-empty" id="readingEmpty">No matching papers. Try clearing one filter or using a broader keyword.</div>
     </section>
 
@@ -1153,24 +1034,29 @@ body{
                  data-author="{{ paper_authors | escape }}"
                  data-title="{{ p.title | escape }}"
                  data-file="{{ p.file | escape }}"
+                 data-journal="{{ p.journal | escape }}"
+                 data-year="{{ p.year | escape }}"
+                 data-abstract="{{ p.abstract | strip_html | escape }}"
                  data-desc="{{ p.desc | strip_html | escape }}">
               <div class="reading-entry-top">
                 <div>
-                  <div class="reading-title">{{ p.title }}</div>
+                  <div class="reading-title">{{ p.title | escape }}</div>
                   {% if paper_authors and paper_authors != "" %}
-                    <p class="reading-author"><strong>Author:</strong> {{ paper_authors }}</p>
+                    <p class="reading-author"><strong>Author:</strong> {{ paper_authors | escape }}</p>
                   {% endif %}
+                  {% if p.file and p.file != "" %}
                   <p class="reading-file">
                     <strong>File:</strong>
                     <a href="{% include pdf_href.html pdf=p.file %}">{% include pdf_label.html pdf=p.file %}</a>
                   </p>
+                  {% endif %}
                 </div>
                 <div class="reading-card-meta" data-card-meta></div>
               </div>
 
               <details class="reading-note">
                 <summary>Quick note</summary>
-                <p class="reading-desc">{{ p.desc }}</p>
+                <p class="reading-desc">{{ p.desc | default: p.abstract }}</p>
               </details>
             </article>
           {% endfor %}
@@ -1191,82 +1077,92 @@ body{
     </div>
   </div>
 
-  <section class="reading-study-view" id="readingStudyView" aria-label="Paper practice games" hidden>
-    <div class="reading-study-hero">
-      <div>
-        <h2 class="reading-study-title">Paper Practice</h2>
-        <p class="reading-study-copy">A simple study mode for memorizing titles, PDFs, journals, years, and quick notes. It uses the current filtered results as the deck.</p>
+
+  <section class="reading-study-view" id="readingStudyView" aria-label="Paper recall" hidden>
+    <div class="pr-top">
+      <div class="pr-brand">
+        <svg width="31" height="31" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M16 9Q10 5 3 6v19q7-1 13 3 6-4 13-3V6q-7-1-13 3v19" stroke-linejoin="round"/>
+          <path d="M7 11q3 0 6 1.6M7 15q3 0 6 1.6M20 3v14l3-2.8 3 2.8V3Z" stroke-linejoin="round"/>
+        </svg>
+        Paper Recall
       </div>
-      <a class="reading-secondary-btn" id="readingBackToLibrary" href="#library">Back to library</a>
+      <a class="pr-link" id="readingBackToLibrary" href="#readingFilters">Paper library <span aria-hidden="true">↗</span></a>
+      <button class="pr-link" id="prExit" type="button" hidden>End session</button>
     </div>
 
-    <div class="reading-game-setup">
-      <div class="reading-game-setup-grid">
-        <div class="reading-game-deck-status" id="readingGameDeckStatus">Deck loading…</div>
-
-        <label for="readingGameMode">
-          <span class="reading-game-label">Mode</span>
-          <select class="reading-game-select" id="readingGameMode">
-            <option value="flashcard">Flashcards</option>
-            <option value="title_pdf">Title → PDF</option>
-            <option value="note_title">Note → Paper</option>
-            <option value="journal_year">Journal &amp; Year</option>
-          </select>
-        </label>
-
-        <label for="readingGameRoundCount">
-          <span class="reading-game-label">Rounds</span>
-          <select class="reading-game-select" id="readingGameRoundCount">
-            <option value="10">10</option>
-            <option value="15">15</option>
-            <option value="25">25</option>
-            <option value="all">All</option>
-          </select>
-        </label>
-
-        <button class="reading-primary-btn" id="readingGameStart" type="button">Start</button>
+    <div id="prHome">
+      <div class="pr-intro">
+        <div>
+          <h1 tabindex="-1" id="prWelcome">What do you remember?</h1>
+          <p>Test yourself before opening your notes. Return to the papers you missed.</p>
+        </div>
+        <svg class="pr-art" viewBox="0 0 260 138" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+          <g transform="translate(8 3)">
+            <path d="M28 112h194m-128 7h44m7 0h18" opacity=".4"/>
+            <g transform="rotate(-9 115 70)">
+              <path d="M47 32H165V108H47z" fill="#bad1b9"/>
+              <path d="M56 24H174V101H56z" fill="#f9f7eb"/>
+              <path d="M66 39h40m-40 8h54m-54 8h25" opacity=".5"/>
+            </g>
+            <g transform="rotate(7 145 70)">
+              <rect x="85" y="25" width="117" height="79" rx="3" fill="#fffef8"/>
+              <path d="M98 42h42" stroke-width="3.5"/>
+              <path d="M98 52h73m-73 7h61m-61 7h69m-69 7h54m-54 7h35" opacity=".55"/>
+              <path d="M174 25v25l7-5 7 5V25Z" fill="#e5a866"/>
+              <path d="m169 82 5 5 12-14" stroke-width="3"/>
+            </g>
+            <path d="M213 40l14-7m-18 1 7-12m0 25 14 1M33 62l-9-4m10 12-12 2"/>
+          </g>
+        </svg>
       </div>
-      <p class="reading-game-mode-note" id="readingGameModeNote">Flashcards show the paper topic first, then reveal the full title, PDF, journal, year, authors, and full summary.</p>
-    </div>
-
-    <div class="reading-game-panel">
-      <div class="reading-game-status-row">
-        <div class="reading-game-progress-shell" aria-hidden="true">
-          <div class="reading-game-progress-fill" id="readingGameProgress"></div>
-        </div>
-        <div class="reading-game-score" id="readingGameScore">Not started</div>
-      </div>
-
-      <div class="reading-game-card" id="readingGameCard">
-        <div class="reading-game-prompt" id="readingGamePrompt">Choose a mode and start</div>
-        <div class="reading-game-question" id="readingGameQuestion">Use filters first if you want to practice a smaller set of papers.</div>
-        <div class="reading-game-options" id="readingGameOptions"></div>
-
-        <div class="reading-game-answer" id="readingGameAnswer" hidden>
-          <div class="reading-game-answer-title">Answer &amp; summary</div>
-          <div id="readingGameAnswerRows"></div>
-        </div>
-
-        <div class="reading-game-controls">
-          <button class="reading-game-control is-primary" id="readingGameReveal" type="button" disabled>Reveal</button>
-          <button class="reading-game-control" id="readingGameKnow" type="button" hidden>I knew it</button>
-          <button class="reading-game-control" id="readingGameMiss" type="button" hidden>Review again</button>
-          <button class="reading-game-control is-primary" id="readingGameNext" type="button" hidden>Next</button>
-          <button class="reading-game-control" id="readingGameRestart" type="button" disabled>Restart</button>
-        </div>
-
-        <div class="reading-game-feedback" id="readingGameFeedback" aria-live="polite"></div>
-      </div>
-
-      <div class="reading-game-result" id="readingGameResult" hidden>
-        <div class="reading-game-result-title" id="readingGameResultTitle">Session complete</div>
-        <p class="reading-game-result-copy" id="readingGameResultCopy"></p>
-        <div class="reading-random-row">
-          <button id="readingGameCopyMissed" type="button">Copy missed PDFs</button>
-        </div>
-        <ol class="reading-game-missed-list" id="readingGameMissedList"></ol>
+      <div class="pr-grid">
+        <section class="pr-box" aria-labelledby="prModeTitle">
+          <h2 id="prModeTitle">Choose a test</h2>
+          <div id="prModes" role="radiogroup" aria-labelledby="prModeTitle"></div>
+        </section>
+        <aside class="pr-box pr-plan" aria-label="Practice settings">
+          <div class="pr-between"><h2>Your session</h2><a id="prFilters" href="#readingFilters">Filter papers</a></div>
+          <p class="pr-small" id="prSelection"></p>
+          <div id="prScope" role="group" aria-label="Papers to practise">
+            <button type="button" data-scope="all">All papers <b>0</b></button>
+            <button type="button" data-scope="due">Due for review <b>0</b></button>
+            <button type="button" data-scope="missed">Missed <b>0</b></button>
+          </div>
+          <h3>Questions</h3>
+          <div class="pr-count" role="group" aria-label="Maximum questions">
+            <button type="button" data-n="5">5</button>
+            <button type="button" data-n="10">10</button>
+            <button type="button" data-n="15">15</button>
+            <button type="button" data-n="25">25</button>
+            <button type="button" data-n="all">All</button>
+          </div>
+          <button id="prStart" type="button" class="pr-primary">Start practice</button>
+          <div id="prHint" class="pr-small" role="status"></div>
+        </aside>
       </div>
     </div>
+
+    <section id="prRun" hidden>
+      <div class="pr-between pr-status"><span id="prRunMode"></span><span id="prProgress"></span></div>
+      <progress value="0" id="prBar" aria-label="Session progress" max="1"></progress>
+      <div class="pr-box pr-card">
+        <p class="pr-overline" id="prPrompt"></p>
+        <h2 id="prQuestion" tabindex="-1"></h2>
+        <div id="prInputs"></div>
+        <div id="prResponse" role="status"></div>
+        <div id="prReference" hidden></div>
+        <div id="prActions" class="pr-actions"></div>
+      </div>
+    </section>
+    <section class="pr-box pr-card" id="prResult" hidden>
+      <p class="pr-overline" id="prResultLabel"></p>
+      <h2 id="prScore" tabindex="-1"></h2>
+      <p class="pr-body" id="prSummary"></p>
+      <div id="prRetry" class="pr-actions"></div>
+      <ol id="prReview"></ol>
+    </section>
+    <div id="prStorage" class="pr-small" role="status">Review history is saved in this browser. Your written answers stay on screen only.</div>
   </section>
 </div>
 
@@ -1274,7 +1170,7 @@ body{
 (function(){
   const libraryView = document.getElementById('readingLibraryView');
   const studyView = document.getElementById('readingStudyView');
-  const openGamesBtn = document.getElementById('readingOpenGames');
+
   const backToLibraryBtn = document.getElementById('readingBackToLibrary');
 
   const input = document.getElementById('readingQuery');
@@ -1313,41 +1209,10 @@ body{
   const compactToggle = document.getElementById('readingCompactToggle');
   const copyVisibleBtn = document.getElementById('readingCopyVisibleBtn');
 
-  const gameDeckStatus = document.getElementById('readingGameDeckStatus');
-  const gameModeSelect = document.getElementById('readingGameMode');
-  const gameRoundCount = document.getElementById('readingGameRoundCount');
-  const gameStartBtn = document.getElementById('readingGameStart');
-  const gameModeNote = document.getElementById('readingGameModeNote');
-  const gameProgress = document.getElementById('readingGameProgress');
-  const gameScore = document.getElementById('readingGameScore');
-  const gamePrompt = document.getElementById('readingGamePrompt');
-  const gameQuestion = document.getElementById('readingGameQuestion');
-  const gameOptions = document.getElementById('readingGameOptions');
-  const gameAnswer = document.getElementById('readingGameAnswer');
-  const gameAnswerRows = document.getElementById('readingGameAnswerRows');
-  const gameRevealBtn = document.getElementById('readingGameReveal');
-  const gameKnowBtn = document.getElementById('readingGameKnow');
-  const gameMissBtn = document.getElementById('readingGameMiss');
-  const gameNextBtn = document.getElementById('readingGameNext');
-  const gameRestartBtn = document.getElementById('readingGameRestart');
-  const gameFeedback = document.getElementById('readingGameFeedback');
-  const gameResult = document.getElementById('readingGameResult');
-  const gameResultTitle = document.getElementById('readingGameResultTitle');
-  const gameResultCopy = document.getElementById('readingGameResultCopy');
-  const gameMissedList = document.getElementById('readingGameMissedList');
-  const gameCopyMissedBtn = document.getElementById('readingGameCopyMissed');
-
   if (!input) return;
 
   const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
   const maxGuideItems = 45;
-
-  const gameModeText = {
-    flashcard: 'Flashcards show only the paper topic first; the full title, PDF, journal, year, authors, and full summary appear after reveal.',
-    title_pdf: 'Title → PDF shows the paper topic only, then asks users to identify the correct PDF file.',
-    note_title: 'Note → Paper shows a quick-note excerpt and uses short paper topics as choices.',
-    journal_year: 'Journal & Year shows the paper topic only, then asks users to recall the journal code and publication year.'
-  };
 
   let selectedPDFs = [];
   let selectedDate = '';
@@ -1358,13 +1223,6 @@ body{
   let letterButtons = [];
   let journalCheckboxes = [];
   let lastVisibleItems = [];
-
-  let gameQueue = [];
-  let gameIndex = 0;
-  let gameCorrect = 0;
-  let gameMissed = [];
-  let gameCurrent = null;
-  let gameAnswered = false;
 
   function fmtCount(value){
     return Number(value || 0).toLocaleString('en-US');
@@ -1542,9 +1400,16 @@ body{
     const file = pdfLabelFromValue(linkLabel || rawFile);
     const fileRaw = rawFile || file;
 
-    const desc = (el.getAttribute('data-desc') || (descNode ? descNode.textContent : '') || '').trim();
-    const href = link ? link.getAttribute('href') : '';
+    const desc = (el.getAttribute('data-desc') ?? (descNode ? descNode.textContent : '')).trim();
+    const abstract = (el.dataset.abstract || '').trim();
+    const target = link ? link.getAttribute('href') : '';
+    const href = target && /^https?:$/.test(link.protocol) ? target : '';
+    if (link && !href) link.removeAttribute('href');
     const meta = parseFileMeta(file);
+    const citation = title.match(/^(.+?)\s*\(([^()]*?)\s*[, ]?\s*((?:19|20)\d{2})\)[ \t]*[-–—:;|]?[ \t]*.+$/);
+    const journalText = citation ? citation[2].replace(/[\s,]+$/,'').trim() : '';
+    meta.year = (el.dataset.year || '').trim() || meta.year || (citation ? citation[3] : '');
+    meta.journal = (el.dataset.journal || '').trim() || meta.journal || journalText;
 
     let initials = initialsFromAuthorParts(meta.authorParts);
 
@@ -1558,7 +1423,7 @@ body{
     }
 
     const fileAuthorLabel = formatAuthorParts(meta.authorParts);
-    const authorDisplay = author || fileAuthorLabel;
+    const authorDisplay = author || fileAuthorLabel || (citation ? citation[1].trim() : '');
     const searchText = [
       author,
       fileAuthorLabel,
@@ -1568,6 +1433,7 @@ body{
       meta.journal,
       meta.year,
       desc,
+      abstract,
       el.textContent
     ].join(' ');
 
@@ -1580,6 +1446,7 @@ body{
       file,
       fileRaw,
       desc,
+      abstract,
       href,
       initials,
       year: meta.year,
@@ -1591,7 +1458,7 @@ body{
 
   const paperData = entries
     .map(getEntryData)
-    .filter(item => item.href && item.file);
+    .filter(item => item.el.hasAttribute("data-title") && (item.title || (item.href && item.file)));
 
   paperData.forEach((item, index) => {
     item.originalIndex = index;
@@ -2015,6 +1882,7 @@ body{
   }
 
   function renderGuide(visibleItems, filters){
+    visibleItems = visibleItems.filter(item => item.href && item.file);
     if (!guideList || !guideCount) return;
 
     guideList.innerHTML = '';
@@ -2029,7 +1897,7 @@ body{
     }
 
     if (!hasActiveFilters(filters)) {
-      guideCount.textContent = `${fmtCount(paperData.length)} PDFs in the library`;
+      guideCount.textContent = `${fmtCount(visibleItems.length)} PDFs in the library`;
       const li = document.createElement('li');
       li.className = 'reading-guide-empty';
       li.textContent = 'Apply a filter to show a focused PDF directory here.';
@@ -2187,7 +2055,7 @@ body{
     const filters = getFilters();
     const currentItems = lastVisibleItems.length ? lastVisibleItems : paperData.filter(item => itemMatches(item, filters));
 
-    selectedPDFs = shuffle(currentItems)
+    selectedPDFs = shuffle(currentItems.filter(item => item.file && item.href))
       .slice(0, 10)
       .map(item => ({
         name: item.file,
@@ -2222,13 +2090,14 @@ body{
       temp.style.left = '-9999px';
       document.body.appendChild(temp);
       temp.select();
-      document.execCommand('copy');
-      document.body.removeChild(temp);
+      try {
+        if (!document.execCommand('copy')) throw new Error('Clipboard unavailable');
+      } finally { temp.remove(); }
     }
   }
 
   async function copyVisiblePDFNames(){
-    const items = lastVisibleItems.length ? lastVisibleItems : getFilteredItems();
+    const items = (lastVisibleItems.length ? lastVisibleItems : getFilteredItems()).filter(item => item.file && item.href);
 
     if (!items.length) {
       if (randomStatus) randomStatus.textContent = 'No current PDF names to copy.';
@@ -2289,434 +2158,438 @@ body{
     }
   }
 
-  function getCurrentDeckForMode(mode){
-    const filters = getFilters();
-    let deck = getFilteredItems();
 
-    if (mode === 'note_title') {
-      deck = deck.filter(item => item.desc && norm(item.desc).length >= 40);
-    }
+  // Memory practice. Reuse the same paper objects, PDF links and filters as the library.
+  const ui = id => document.getElementById('pr' + id);
+  const tests = {
+    recall: ['Research recall','Write the question, research design and main finding.', 'M5 19h4L20 8l-4-4L5 15v4ZM13 7l4 4M4 22h16'],
+    note: ['Note → title','Match a passage to the right paper.', 'M5 3h14v18H5zM8 8h8M8 12h8M8 16h5'],
+    gaps: ['Fill in the blanks','Complete an abstract or a reading note from memory.', 'M3 7h18M3 12h4m10 0h4M9 10v5h6v-5M3 18h18'],
+    author: ['Authors & year → title','Identify the paper from its citation.', 'M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21a8 7 0 0 1 16 0'],
+    journal: ['Title → journal & year','Recall where and when a paper appeared.', 'M4 5h16v16H4zM8 3v4m8-4v4M4 10h16m-12 4h2m4 0h2m-8 3h2'],
+    flash: ['Flashcards','Say the citation and key result, then check your recall.', 'M3 8h15v12H3zM6 4h15v13M7 12h7m-7 4h4'],
+    pdf: ['Title → PDF','Pick the matching file from your library.', 'M6 3h8l5 5v13H6zM14 3v6h5M9 13h7m-7 4h5']
+  };
+  const statusText = ui('Storage');
+  const keys = Object.keys(tests);
+  const scopeBtns = Array.from(studyView.querySelectorAll('[data-scope]'));
+  const nBtns = Array.from(studyView.querySelectorAll('[data-n]'));
+  const fields = ui('Inputs'), actions = ui('Actions'), ref = ui('Reference');
+  let mode = 'recall', scope = 'all', limit = '10';
+  let pool = [], session = [], missed = [], pos = 0, graded = false;
+  let screen = 'Home';
+  const storeKey = 'paper-recall.v1/' + location.pathname.replace(/\/+$/, '');
+  let records = new Map();
+  let canSave = true;
 
-    if (mode === 'journal_year') {
-      deck = deck.filter(item => item.journal || item.year);
-    }
-
-    return { deck, filters };
+  function localOnly(){
+    canSave = false;
+    statusText.textContent = 'Browser storage is unavailable. Review history will last until this page closes or reloads.';
   }
+  try {
+    records = new Map(JSON.parse(localStorage.getItem(storeKey) || '[]'));
+  } catch (_) { localOnly(); }
 
-  function refreshGameDeckStatus(){
-    if (!gameDeckStatus || !gameModeSelect) return;
-
-    const mode = gameModeSelect.value;
-    const result = getCurrentDeckForMode(mode);
-    const filterText = readableFilterSummary(result.filters);
-    const label = result.deck.length === 1 ? 'paper' : 'papers';
-
-    gameDeckStatus.textContent = `${fmtCount(result.deck.length)} ${label} in practice deck · ${filterText}`;
-    if (gameStartBtn) gameStartBtn.disabled = result.deck.length === 0;
+  function node(tag, text, cls){
+    const el = document.createElement(tag);
+    if (text != null) el.textContent = text;
+    if (cls) el.className = cls;
+    return el;
   }
-
-  function setGameModeNote(){
-    if (!gameModeNote || !gameModeSelect) return;
-    gameModeNote.textContent = gameModeText[gameModeSelect.value] || gameModeText.flashcard;
+  function button(parent, text, onClick, cls){
+    const el = node('button', text, cls);
+    el.type = 'button';
+    el.addEventListener('click', onClick);
+    parent.append(el);
+    return el;
   }
-
-  function openStudyView(event){
-    if (event) event.preventDefault();
-
-    if (libraryView) libraryView.hidden = true;
-    if (studyView) studyView.hidden = false;
-    if (window.location.hash !== '#study-games') {
-      window.history.pushState(null, '', '#study-games');
-    }
-
-    refreshGameDeckStatus();
-    resetGameCard();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-
-  function showLibraryView(event){
-    if (event) event.preventDefault();
-
-    if (studyView) studyView.hidden = true;
-    if (libraryView) libraryView.hidden = false;
-
-    if (window.location.hash === '#study-games') {
-      window.history.pushState(null, '', window.location.pathname + window.location.search + '#library');
-    }
-
-    setTimeout(() => {
-      const target = document.getElementById('library');
-      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }, 0);
-  }
-
-  function resetGameState(){
-    gameQueue = [];
-    gameIndex = 0;
-    gameCorrect = 0;
-    gameMissed = [];
-    gameCurrent = null;
-    gameAnswered = false;
-  }
-
-  function resetGameCard(){
-    resetGameState();
-    if (gameProgress) gameProgress.style.width = '0%';
-    if (gameScore) gameScore.textContent = 'Not started';
-    if (gamePrompt) gamePrompt.textContent = 'Choose a mode and start';
-    if (gameQuestion) {
-      gameQuestion.textContent = 'Use filters first if you want to practice a smaller set of papers.';
-      gameQuestion.classList.remove('is-note');
-    }
-    if (gameOptions) gameOptions.innerHTML = '';
-    if (gameAnswer) gameAnswer.hidden = true;
-    if (gameAnswerRows) gameAnswerRows.innerHTML = '';
-    if (gameFeedback) {
-      gameFeedback.textContent = '';
-      gameFeedback.className = 'reading-game-feedback';
-    }
-    if (gameRevealBtn) {
-      gameRevealBtn.hidden = false;
-      gameRevealBtn.disabled = true;
-    }
-    if (gameKnowBtn) gameKnowBtn.hidden = true;
-    if (gameMissBtn) gameMissBtn.hidden = true;
-    if (gameNextBtn) gameNextBtn.hidden = true;
-    if (gameRestartBtn) gameRestartBtn.disabled = true;
-    if (gameResult) gameResult.hidden = true;
-  }
-
-  function updateGameScore(){
-    const total = gameQueue.length;
-    const currentRound = Math.min(gameIndex + 1, total);
-    const completed = gameAnswered ? currentRound : gameIndex;
-    const percent = total ? Math.round((completed / total) * 100) : 0;
-
-    if (gameProgress) gameProgress.style.width = `${percent}%`;
-    if (gameScore) {
-      gameScore.textContent = total
-        ? `Round ${currentRound} / ${total} · ${gameCorrect} correct`
-        : 'Not started';
+  const topic = p => p.shortTitle || p.title;
+  const note = p => p.desc || p.abstract;
+  const textForGaps = p => p.abstract || p.desc;
+  const cite = p => [p.authorDisplay, p.year].filter(Boolean).join(' · ');
+  const journalYear = p => [p.journal,p.year].filter(Boolean).join(' · ');
+  const choiceTest = () => ['note','author','journal','pdf'].includes(mode);
+  const selfTest = () => mode === 'recall' || mode === 'flash';
+  const keyFor = p => mode + '|' + p.recallId;
+  const info = p => records.get(keyFor(p)) || {};
+  function record(p, ok){
+    const step = ok ? Math.min(5, (Number(info(p).step) || 0) + 1) : 0;
+    const due = new Date();
+    due.setDate(due.getDate() + [0,1,3,7,14,30][step]);
+    due.setHours(0,0,0,0);
+    const result = {step, due:due.getTime(), missed:!ok};
+    if (!ok && mode === 'gaps') result.positions = p.positions;
+    records.set(keyFor(p), result);
+    if (canSave) {
+      try { localStorage.setItem(storeKey, JSON.stringify(Array.from(records))); }
+      catch (_) { localOnly(); }
     }
   }
 
-  function gameTag(item){
-    return [item.journal || 'Unknown journal', item.year || 'Unknown year'].join(' · ');
+  // Each prompt hides the source file until the answer is revealed.
+  function clue(p){
+    if (mode === 'note') return excerpt(note(p), 440);
+    if (mode === 'author') return cite(p);
+    return topic(p);
   }
-
-  function displayPracticeTitle(item){
-    return item.shortTitle || item.title || item.file;
+  function solution(p){
+    if (mode === 'journal') return journalYear(p);
+    if (mode === 'pdf') return p.file;
+    return topic(p);
   }
-
-  function answerValue(item, mode){
-    if (mode === 'title_pdf') return item.file;
-    if (mode === 'note_title') return displayPracticeTitle(item);
-    if (mode === 'journal_year') return gameTag(item);
-    return displayPracticeTitle(item);
-  }
-
-  function makeOptions(correctItem, mode){
-    const correctValue = answerValue(correctItem, mode);
-    const seen = new Set([correctValue]);
-    const candidates = shuffle(paperData)
-      .filter(item => item !== correctItem)
-      .map(item => answerValue(item, mode))
-      .filter(value => {
-        if (!value || seen.has(value)) return false;
-        seen.add(value);
-        return true;
-      })
-      .slice(0, 3);
-
-    return shuffle([correctValue].concat(candidates));
-  }
-
-  function addAnswerRow(label, content, isLink, isLong){
-    if (!gameAnswerRows || !content) return;
-
-    const row = document.createElement('div');
-    const strong = document.createElement('strong');
-    const value = isLink ? document.createElement('a') : document.createElement('span');
-
-    row.className = 'reading-game-answer-row';
-    if (isLong) row.classList.add('is-long');
-    strong.textContent = label;
-
-    if (isLink) {
-      value.textContent = content.text;
-      value.href = content.href;
-      value.target = '_blank';
-      value.rel = 'noopener';
-    } else {
-      value.textContent = content;
-    }
-
-    row.appendChild(strong);
-    row.appendChild(value);
-    gameAnswerRows.appendChild(row);
-  }
-
-  function renderAnswer(item){
-    if (!gameAnswer || !gameAnswerRows) return;
-
-    gameAnswerRows.innerHTML = '';
-    addAnswerRow('Practice title', displayPracticeTitle(item));
-    addAnswerRow('Full title', item.title, false, true);
-    addAnswerRow('PDF', { text: item.file, href: item.href }, true);
-    addAnswerRow('Journal', item.journal || 'Unknown');
-    addAnswerRow('Year', item.year || 'Unknown');
-    if (item.authorDisplay) addAnswerRow('Authors', item.authorDisplay);
-    if (item.desc) addAnswerRow('Summary', item.desc, false, true);
-
-    gameAnswer.hidden = false;
-  }
-
-  function setFeedback(text, state){
-    if (!gameFeedback) return;
-    gameFeedback.textContent = text || '';
-    gameFeedback.className = 'reading-game-feedback';
-    if (state) gameFeedback.classList.add(state);
-  }
-
-  function markMissed(item){
-    if (!item) return;
-    if (!gameMissed.some(existing => existing.file === item.file)) {
-      gameMissed.push(item);
-    }
-  }
-
-  function finishMultipleChoice(isCorrect){
-    if (!gameCurrent || gameAnswered) return;
-
-    gameAnswered = true;
-    if (isCorrect) {
-      gameCorrect += 1;
-      setFeedback('Correct.', 'is-good');
-    } else {
-      markMissed(gameCurrent);
-      setFeedback('Review this one again.', 'is-bad');
-    }
-
-    renderAnswer(gameCurrent);
-    if (gameNextBtn) gameNextBtn.hidden = false;
-    if (gameRestartBtn) gameRestartBtn.disabled = false;
-    updateGameScore();
-  }
-
-  function renderOptions(item, mode){
-    if (!gameOptions) return;
-
-    gameOptions.innerHTML = '';
-    const correctValue = answerValue(item, mode);
-    const options = makeOptions(item, mode);
-
-    for (const value of options) {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'reading-game-option';
-      btn.textContent = value;
-      btn.addEventListener('click', () => {
-        if (gameAnswered) return;
-
-        const isCorrect = value === correctValue;
-        btn.classList.add(isCorrect ? 'is-correct' : 'is-wrong');
-
-        for (const optionBtn of gameOptions.querySelectorAll('.reading-game-option')) {
-          optionBtn.disabled = true;
-          if (optionBtn.textContent === correctValue) {
-            optionBtn.classList.add('is-correct');
-          }
-        }
-
-        finishMultipleChoice(isCorrect);
-      });
-      gameOptions.appendChild(btn);
-    }
-  }
-
-  function renderRound(){
-    if (gameIndex >= gameQueue.length) {
-      finishGame();
-      return;
-    }
-
-    const mode = gameModeSelect ? gameModeSelect.value : 'flashcard';
-    const item = gameQueue[gameIndex];
-    gameCurrent = item;
-    gameAnswered = false;
-
-    if (gameResult) gameResult.hidden = true;
-    if (gameAnswer) gameAnswer.hidden = true;
-    if (gameAnswerRows) gameAnswerRows.innerHTML = '';
-    if (gameOptions) gameOptions.innerHTML = '';
-    if (gameNextBtn) gameNextBtn.hidden = true;
-    if (gameKnowBtn) gameKnowBtn.hidden = true;
-    if (gameMissBtn) gameMissBtn.hidden = true;
-    if (gameRevealBtn) {
-      gameRevealBtn.hidden = mode !== 'flashcard';
-      gameRevealBtn.disabled = mode !== 'flashcard';
-    }
-    if (gameRestartBtn) gameRestartBtn.disabled = false;
-    setFeedback('', '');
-
-    if (gameQuestion) gameQuestion.classList.remove('is-note');
-
-    if (mode === 'flashcard') {
-      if (gamePrompt) gamePrompt.textContent = 'Recall from the paper topic';
-      if (gameQuestion) gameQuestion.textContent = displayPracticeTitle(item);
-    } else if (mode === 'title_pdf') {
-      if (gamePrompt) gamePrompt.textContent = 'Choose the correct PDF';
-      if (gameQuestion) gameQuestion.textContent = displayPracticeTitle(item);
-      renderOptions(item, mode);
-    } else if (mode === 'note_title') {
-      if (gamePrompt) gamePrompt.textContent = 'Which paper matches this note?';
-      if (gameQuestion) {
-        gameQuestion.textContent = excerpt(item.desc, 360);
-        gameQuestion.classList.add('is-note');
+  const fillers = new Set('these those their there where which about using based study paper authors results findings evidence shows finds suggest through within across under while between whether effects effect during after first second because also however provide examine further consistent identify sample employ estimates above below'.split(' '));
+  function gapWords(text){
+    const hits = [];
+    for (const match of text.matchAll(/[\p{L}\p{M}]+/gu)){
+      if (match[0].length >= 5 && !fillers.has(norm(match[0]))) {
+        hits.push({word: match[0], start:match.index, end:match.index + match[0].length});
       }
-      renderOptions(item, mode);
-    } else if (mode === 'journal_year') {
-      if (gamePrompt) gamePrompt.textContent = 'Recall journal and year';
-      if (gameQuestion) gameQuestion.textContent = displayPracticeTitle(item);
-      renderOptions(item, mode);
     }
-
-    updateGameScore();
+    return hits;
+  }
+  const clean = s => norm(s).replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  for (const p of paperData){
+    p.recallId = JSON.stringify([norm(p.file),norm(topic(p)),norm(p.year)]);
+    p.gaps = gapWords(textForGaps(p));
+  }
+  function eligible(items){
+    const seen = new Set(), unique = [];
+    for (const p of items){
+      if (!topic(p) || seen.has(p.recallId)) continue;
+      if (mode === 'recall' && !note(p)) continue;
+      if (mode === 'gaps' && !p.gaps.length) continue;
+      if (mode === 'note' && (!note(p) || clean(clue(p)).includes(clean(topic(p))))) continue;
+      if (mode === 'author' && (!p.authorDisplay || !p.year)) continue;
+      if (mode === 'journal' && (!p.journal || !p.year)) continue;
+      if (mode === 'pdf' && !p.file) continue;
+      if (mode === 'flash' && !note(p) && !cite(p) && !p.file && !p.journal) continue;
+      seen.add(p.recallId);
+      unique.push(p);
+    }
+    if (!choiceTest()) return unique;
+    // Skip ambiguous prompts, e.g. two papers by the same authors in one year.
+    const answers = new Map();
+    for (const p of unique){
+      const q = clean(clue(p)), a = norm(solution(p));
+      if (!answers.has(q)) answers.set(q, a);
+      else if (answers.get(q) !== a) answers.set(q, null);
+    }
+    return unique.filter(p => answers.get(clean(clue(p))));
   }
 
-  function startGame(){
-    const mode = gameModeSelect ? gameModeSelect.value : 'flashcard';
-    const result = getCurrentDeckForMode(mode);
-    let deck = result.deck;
+  function modePicker(){
+    for (const k of keys){
+      const [name, description, path] = tests[k];
+      const label = node('label'), icon = node('span', null, 'pr-icon');
+      const radio = node('input'), words = node('span');
+      // Only static, local SVG path literals appear here.
+      icon.innerHTML = '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="'+path+'"/></svg>';
+      words.append(node('strong',name), node('span',description,'pr-small'));
+      radio.type = 'radio'; radio.name = 'prTest'; radio.value = k;
+      radio.checked = k === mode;
+      radio.addEventListener('change', () => {
+        mode = k;
+        scope = 'all';
+        refreshGameDeckStatus();
+      });
+      label.append(icon, words, radio);
+      ui('Modes').append(label);
+    }
+  }
 
-    if (!deck.length) {
-      resetGameCard();
-      setFeedback('No papers are available for this mode under the current filters.', 'is-bad');
+  function subset(deck, which){
+    if (which === 'missed') return deck.filter(p => info(p).missed);
+    if (which === 'due') return deck.filter(p => info(p).due <= Date.now());
+    return deck;
+  }
+  function refreshGameDeckStatus(){
+    if (screen !== 'Home') return;
+    const items = getFilteredItems(), filters = getFilters();
+    pool = eligible(items);
+    const active = subset(pool,scope);
+    const size = limit === 'all' ? active.length : Math.min(Number(limit),active.length);
+    const choices = choiceTest() ? new Set(pool.map(p => norm(solution(p)))).size : 0;
+    const tooFew = choiceTest() && choices < 2;
+    const n = items.length;
+    ui('Selection').textContent = (hasActiveFilters(filters) ? 'Filtered library' : 'Full library') +
+      ' · ' + fmtCount(n) + (n === 1 ? ' paper' : ' papers') +
+      (pool.length < n ? ' · ' + pool.length + ' usable for this test' : '');
+    for (const radio of ui('Modes').querySelectorAll('input')){
+      radio.checked = radio.value === mode;
+      radio.closest('label').classList.toggle('pr-on', radio.checked);
+    }
+    for (const b of scopeBtns){
+      b.setAttribute('aria-pressed', String(b.dataset.scope === scope));
+      b.querySelector('b').textContent = fmtCount(subset(pool,b.dataset.scope).length);
+    }
+    for (const b of nBtns) b.setAttribute('aria-pressed', String(b.dataset.n === limit));
+    ui('Start').disabled = size === 0 || tooFew;
+    ui('Start').textContent = size && !tooFew ? 'Start ' + size + (size === 1 ? ' question' : ' questions') + '  →' : 'Start practice';
+    let help = 'Missed papers are due now. Correct answers return in 1, 3, 7, 14 or 30 days.';
+    if (!n) help = paperData.length ? 'No papers match. Change or clear the library filters.' : 'Add papers to your reading data to start practising.';
+    else if (!pool.length) help = ({
+      recall:'This test needs a title and a note or abstract. Try Flashcards instead.',
+      gaps:'No suitable words in these notes or abstracts. Try another test.',
+      note:'Choose notes with a unique passage that does not contain the title.',
+      author:'Choose papers with authors, a year and an unambiguous citation.',
+      journal:'Choose papers with both a journal and a year.',
+      flash:'These papers need titles and some reference information.',
+      pdf:'No matching PDFs. Choose another test or change the filters.'
+    })[mode];
+    else if (tooFew) help = 'This test needs two distinct answers. Broaden the filters or try Flashcards.';
+    else if (!size) help = scope === 'missed' ? 'No missed papers for this test. Choose All papers.' : 'Nothing is due for this test. Choose All papers.';
+    ui('Hint').textContent = help;
+  }
+
+  function showScreen(next){
+    screen = next;
+    for (const name of ['Home','Run','Result']) ui(name).hidden = name !== next;
+    backToLibraryBtn.hidden = next === 'Run';
+    ui('Exit').hidden = next !== 'Run';
+    if (next === 'Home') refreshGameDeckStatus();
+  }
+  function focusTitle(id){
+    ui(id).focus({preventScroll:true});
+    studyView.scrollIntoView({block:'start',behavior:'instant'});
+  }
+  function home(){
+    session = []; missed = []; pos = 0;
+    fields.replaceChildren();
+    ref.replaceChildren();
+    actions.replaceChildren();
+    ui('Review').replaceChildren();
+    ui('Retry').replaceChildren();
+    showScreen('Home');
+    focusTitle('Welcome');
+  }
+
+  function addPDF(parent,p){
+    if (!p.href || !p.file) return;
+    const link = node('a', 'Open PDF · ' + p.file);
+    link.href = p.href; link.target = '_blank'; link.rel = 'noopener noreferrer';
+    parent.append(link);
+  }
+  function showAnswer(p){
+    ref.replaceChildren(node('strong',topic(p)));
+    const details = [p.authorDisplay,p.journal,p.year].filter(Boolean).join(' · ');
+    if (details) ref.append(node('p',details,'pr-small'));
+    for (const [heading,text] of [['Reading note',p.desc],['Abstract',p.abstract]]){
+      if (!text || (heading === 'Abstract' && text === p.desc)) continue;
+      ref.append(node('h3',heading),node('p',text));
+    }
+    addPDF(ref,p);
+    ref.hidden = false;
+  }
+  function progress(){
+    const done = pos + (graded ? 1 : 0);
+    ui('Bar').max = session.length; ui('Bar').value = done;
+    ui('Progress').textContent = (pos+1) + ' / ' + session.length + '  ·  ' + (done-missed.length) + (selfTest() ? ' recalled' : ' correct');
+  }
+  function response(msg, wrong){
+    ui('Response').textContent = msg;
+    ui('Response').classList.toggle('pr-wrong', Boolean(wrong));
+  }
+  function grade(ok,feedback){
+    if (graded || screen !== 'Run') return;
+    graded = true;
+    const p = session[pos];
+    if (!ok) missed.push(p);
+    record(p,ok);
+    progress();
+    if (ref.hidden) showAnswer(p);
+    response(feedback + (ok ? '' : ' Added to Missed.'), !ok);
+    actions.replaceChildren();
+    const last = pos+1 === session.length;
+    button(actions, last ? 'See results' : 'Next paper  →', () => {
+      if (!graded) return;
+      if (last) finish();
+      else { pos++; question(); }
+    }, 'pr-primary');
+    ui('Response').scrollIntoView({block:'nearest',behavior:'instant'});
+  }
+
+  function freeRecall(p){
+    if (mode === 'recall'){
+      for (const [title,hint] of [
+        ['Research question','What are the authors trying to explain?'],
+        ['Research design','What data, comparison, identifying assumption or model do they use?'],
+        ['Main finding','What do they find? Include the sign or magnitude if you can.']
+      ]){
+        const label = node('label',title);
+        const box = node('textarea');
+        box.placeholder = hint; box.rows = 2; box.autocomplete = 'off';
+        label.append(box); fields.append(label);
+      }
+    }
+    button(actions,'Reveal answer', () => {
+      fields.querySelectorAll('textarea').forEach(el => el.readOnly = true);
+      response(mode === 'recall' ? 'Compare your answer with the reference. How much could you recall?' : 'Did you recall the citation and main result?');
+      showAnswer(p);
+      actions.replaceChildren();
+      button(actions,'Review again',() => grade(false,'Marked for review.'),'pr-wrong');
+      button(actions,'I remembered',() => grade(true,'Marked as recalled.'),'pr-primary');
+      ui('Response').scrollIntoView({block:'nearest',behavior:'instant'});
+    },'pr-primary');
+  }
+  function options(p){
+    const answer = solution(p);
+    const dis = new Map();
+    for (const other of shuffle(pool)){
+      const value = solution(other);
+      if (norm(value) !== norm(answer)) dis.set(norm(value),value);
+      if (dis.size === 3) break;
+    }
+    const values = shuffle([answer,...dis.values()]);
+    for (const [i,value] of values.entries()){
+      const b = button(fields,'', () => {
+        if (graded) return;
+        for (const [j,el] of Array.from(fields.children).entries()){
+          el.disabled = true;
+          if (values[j] === answer) el.classList.add('pr-right');
+          else if (j === i) el.classList.add('pr-wrong');
+        }
+        grade(value === answer, value === answer ? 'Correct.' : 'Correct answer — ' + answer + '.');
+      });
+      b.append(node('b','ABCD'[i]),node('span',value));
+    }
+  }
+
+  function completeText(p){
+    const text = textForGaps(p);
+    // Retry missed words at their original positions, without saving answer text.
+    const saved = info(p).positions;
+    const blanks = Array.isArray(saved) ? p.gaps.filter(hit => saved.includes(hit.start)).slice(0,3) : [];
+    if (!blanks.length){
+      for (const hit of shuffle(p.gaps)){
+        if (blanks.every(b => norm(b.word) !== norm(hit.word) && Math.abs(b.start - hit.start) >= 22)) blanks.push(hit);
+        if (blanks.length === 3) break;
+      }
+    }
+    blanks.sort((a,b) => a.start - b.start);
+    p.positions = blanks.map(hit => hit.start);
+    let from = 0;
+    const passage = node('p',null,'pr-passage');
+    const boxes = blanks.map((hit,i) => {
+      const box = node('input',null,'pr-gap');
+      box.setAttribute('aria-label','Missing word ' + (i+1));
+      box.setAttribute('autocapitalize','off');
+      box.spellcheck = false; box.autocomplete = 'off';
+      box.placeholder = '('+(i+1)+')';
+      passage.append(text.slice(from,hit.start),box);
+      from = hit.end;
+      return box;
+    });
+    passage.append(text.slice(from));
+    fields.append(passage);
+    button(actions,'Check words',() => {
+      let correct = 0;
+      for (const [i,box] of boxes.entries()){
+        const right = clean(box.value) === clean(blanks[i].word);
+        box.readOnly = true;
+        box.classList.add(right ? 'pr-right' : 'pr-wrong');
+        if (right) correct++;
+      }
+      const answers = blanks.map((h,i) => '('+(i+1)+') '+h.word).join('  ·  ');
+      grade(correct === blanks.length,correct + '/' + blanks.length + ' words correct. ' + answers + '.');
+    },'pr-primary');
+  }
+
+  function question(){
+    const p = session[pos];
+    graded = false;
+    progress();
+    actions.replaceChildren(); fields.replaceChildren(); ref.replaceChildren();
+    ref.hidden = true; response('');
+    ui('Prompt').textContent = ({
+      recall:'Recall the paper without your notes', note: p.desc ? 'Which paper matches this reading note?' : 'Which paper matches this abstract?',
+      gaps:(p.abstract ? 'Abstract' : 'Reading note') + ' · Fill in the missing words',
+      author:'Which paper did they write?',journal:'Which journal and year?',pdf:'Which file belongs to this paper?',
+      flash:'Recall the authors, year and main finding'
+    })[mode];
+    ui('Question').textContent = clue(p);
+    ui('Question').classList.toggle('pr-note',mode === 'note');
+    if (selfTest()) freeRecall(p);
+    else if (mode === 'gaps') completeText(p);
+    else options(p);
+    focusTitle('Question');
+  }
+
+  function start(deck){
+    if (!deck.length) return;
+    session = shuffle(deck);
+    missed = []; pos = 0;
+    ui('RunMode').textContent = tests[mode][0];
+    showScreen('Run');
+    question();
+  }
+
+  function finish(){
+    const total = session.length, correct = total - missed.length;
+    const retry = ui('Retry'), list = ui('Review');
+    fields.replaceChildren(); actions.replaceChildren(); ref.replaceChildren();
+    retry.replaceChildren(); list.replaceChildren();
+    ui('ResultLabel').textContent = tests[mode][0] + (selfTest() ? ' · Self-assessment' : ' · Results');
+    ui('Score').textContent = correct + ' / ' + total + (selfTest() ? ' recalled' : ' correct') + '  ·  ' + Math.round(100*correct/total) + '%';
+    ui('Summary').textContent = missed.length ? missed.length + (missed.length === 1 ? ' paper needs' : ' papers need') + ' another look.' : 'All clear. Your next review is scheduled.';
+    if (missed.length){
+      button(retry,'Retry missed ('+missed.length+')',()=>start(missed.slice()),'pr-primary');
+      button(retry,'Copy missed list', async e => {
+        const b = e.currentTarget;
+        try {
+          await copyText(missed.map(p => p.file || topic(p)).join('\n'));
+          b.textContent = 'Copied';
+        } catch (_) { b.textContent = 'Copy unavailable'; }
+      });
+      for (const p of missed){
+        const li = node('li',topic(p));
+        if (p.file) { li.append(node('br')); addPDF(li,p); }
+        list.append(li);
+      }
+    }
+    button(retry,'New session',home,missed.length ? '' : 'pr-primary');
+    showScreen('Result');
+    focusTitle('Score');
+  }
+
+  function route(initial){
+    const hash = location.hash;
+    const library = ['#library','#readingFilters','#readingLibraryView'].includes(hash);
+    libraryView.hidden = !library;
+    studyView.hidden = library;
+    if (library && screen !== 'Home') home();
+    if (!library) refreshGameDeckStatus();
+    if (library) {
+      const target = document.getElementById(hash.slice(1));
+      if (target) target.scrollIntoView({block:'start',behavior:'instant'});
+    } else if (!initial) {
+      focusTitle('Welcome');
+    }
+  }
+
+  function setupPractice(){
+    modePicker();
+    for (const b of scopeBtns) b.addEventListener('click', () => {
+      scope = b.dataset.scope; refreshGameDeckStatus();
+    });
+    for (const b of nBtns) b.addEventListener('click', () => {
+      limit = b.dataset.n; refreshGameDeckStatus();
+    });
+    ui('Start').addEventListener('click',() => {
       refreshGameDeckStatus();
-      return;
-    }
-
-    const roundValue = gameRoundCount ? gameRoundCount.value : '10';
-    const roundLimit = roundValue === 'all' ? deck.length : Math.min(deck.length, Number(roundValue) || 10);
-
-    resetGameState();
-    gameQueue = shuffle(deck).slice(0, roundLimit);
-    gameIndex = 0;
-    gameCorrect = 0;
-    gameMissed = [];
-
-    if (gameResult) gameResult.hidden = true;
-    renderRound();
+      if (ui('Start').disabled) return;
+      const deck = subset(pool,scope);
+      start(shuffle(deck).slice(0,limit === 'all' ? deck.length : Number(limit)));
+    });
+    ui('Exit').addEventListener('click',() => {
+      if (!graded && Array.from(fields.querySelectorAll('textarea,input')).some(el => el.value.trim()) &&
+          !window.confirm('End this session and discard your ungraded answer?')) return;
+      home();
+    });
+    window.addEventListener('hashchange',() => route(false));
+    window.addEventListener('pageshow',() => { if (screen === 'Home') refreshGameDeckStatus(); });
+    document.addEventListener('visibilitychange',() => { if (!document.hidden && screen === 'Home') refreshGameDeckStatus(); });
   }
 
-  function revealFlashcard(){
-    if (!gameCurrent || gameAnswered) return;
-
-    renderAnswer(gameCurrent);
-    setFeedback('Mark whether you knew it without looking.', '');
-    if (gameRevealBtn) gameRevealBtn.hidden = true;
-    if (gameKnowBtn) gameKnowBtn.hidden = false;
-    if (gameMissBtn) gameMissBtn.hidden = false;
-  }
-
-  function resolveFlashcard(knewIt){
-    if (!gameCurrent || gameAnswered) return;
-
-    gameAnswered = true;
-    if (knewIt) {
-      gameCorrect += 1;
-      setFeedback('Marked as known.', 'is-good');
-    } else {
-      markMissed(gameCurrent);
-      setFeedback('Added to review list.', 'is-bad');
-    }
-
-    if (gameKnowBtn) gameKnowBtn.hidden = true;
-    if (gameMissBtn) gameMissBtn.hidden = true;
-    if (gameNextBtn) gameNextBtn.hidden = false;
-    updateGameScore();
-  }
-
-  function nextRound(){
-    if (!gameQueue.length) return;
-
-    gameIndex += 1;
-    if (gameIndex >= gameQueue.length) {
-      finishGame();
-    } else {
-      renderRound();
-    }
-  }
-
-  function finishGame(){
-    const total = gameQueue.length;
-    const accuracy = total ? Math.round((gameCorrect / total) * 100) : 0;
-
-    if (gameProgress) gameProgress.style.width = '100%';
-    if (gameScore) gameScore.textContent = total ? `${gameCorrect} / ${total} correct` : 'Not started';
-    if (gamePrompt) gamePrompt.textContent = 'Session complete';
-    if (gameQuestion) {
-      gameQuestion.textContent = total
-        ? `Accuracy: ${accuracy}%. ${gameMissed.length ? 'Review the missed papers below.' : 'No missed papers in this round.'}`
-        : 'Start a session to practice the library.';
-      gameQuestion.classList.remove('is-note');
-    }
-    if (gameOptions) gameOptions.innerHTML = '';
-    if (gameAnswer) gameAnswer.hidden = true;
-    if (gameRevealBtn) gameRevealBtn.hidden = true;
-    if (gameKnowBtn) gameKnowBtn.hidden = true;
-    if (gameMissBtn) gameMissBtn.hidden = true;
-    if (gameNextBtn) gameNextBtn.hidden = true;
-    setFeedback('', '');
-    renderGameResult(total, accuracy);
-  }
-
-  function renderGameResult(total, accuracy){
-    if (!gameResult || !gameMissedList) return;
-
-    gameResult.hidden = false;
-    if (gameResultTitle) gameResultTitle.textContent = 'Session complete';
-    if (gameResultCopy) {
-      gameResultCopy.textContent = total
-        ? `${gameCorrect} / ${total} correct (${accuracy}%). ${gameMissed.length} paper${gameMissed.length === 1 ? '' : 's'} marked for review.`
-        : 'No session was started.';
-    }
-
-    gameMissedList.innerHTML = '';
-
-    if (!gameMissed.length) {
-      const li = document.createElement('li');
-      li.textContent = 'No missed papers.';
-      gameMissedList.appendChild(li);
-      if (gameCopyMissedBtn) gameCopyMissedBtn.disabled = true;
-      return;
-    }
-
-    if (gameCopyMissedBtn) gameCopyMissedBtn.disabled = false;
-
-    for (const item of gameMissed) {
-      const li = document.createElement('li');
-      const a = document.createElement('a');
-      a.textContent = item.file;
-      a.href = item.href;
-      a.target = '_blank';
-      a.rel = 'noopener';
-      li.appendChild(a);
-      gameMissedList.appendChild(li);
-    }
-  }
-
-  async function copyMissedPDFs(){
-    if (!gameMissed.length) return;
-
-    const text = gameMissed
-      .map((item, index) => `${index + 1}. ${item.file}`)
-      .join('\n');
-
-    await copyText(text);
-    setFeedback(`Copied ${gameMissed.length} missed PDF name${gameMissed.length === 1 ? '' : 's'} to clipboard.`, 'is-good');
-  }
 
   input.addEventListener('input', update);
   input.addEventListener('keydown', (e) => {
@@ -2795,42 +2668,13 @@ body{
   if (downloadNamesBtn) downloadNamesBtn.addEventListener('click', () => downloadSelectedNames(true));
   if (copyDownloadBtn) copyDownloadBtn.addEventListener('click', copyAndDownloadSelectedNames);
 
-  if (openGamesBtn) openGamesBtn.addEventListener('click', openStudyView);
-  if (backToLibraryBtn) backToLibraryBtn.addEventListener('click', showLibraryView);
-  if (gameModeSelect) {
-    gameModeSelect.addEventListener('change', () => {
-      setGameModeNote();
-      refreshGameDeckStatus();
-      resetGameCard();
-    });
-  }
-  if (gameStartBtn) gameStartBtn.addEventListener('click', startGame);
-  if (gameRestartBtn) gameRestartBtn.addEventListener('click', startGame);
-  if (gameRevealBtn) gameRevealBtn.addEventListener('click', revealFlashcard);
-  if (gameKnowBtn) gameKnowBtn.addEventListener('click', () => resolveFlashcard(true));
-  if (gameMissBtn) gameMissBtn.addEventListener('click', () => resolveFlashcard(false));
-  if (gameNextBtn) gameNextBtn.addEventListener('click', nextRound);
-  if (gameCopyMissedBtn) gameCopyMissedBtn.addEventListener('click', copyMissedPDFs);
-
-  window.addEventListener('hashchange', () => {
-    if (window.location.hash === '#study-games') {
-      openStudyView();
-    } else if (!studyView.hidden) {
-      showLibraryView();
-    }
-  });
-
+  setupPractice();
   hydrateCardMeta();
   buildLetterButtons();
   buildYearOptions();
   buildJournalOptions();
   setActionButtonsEnabled(false);
-  setGameModeNote();
-  resetGameCard();
   update();
-
-  if (window.location.hash === '#study-games') {
-    openStudyView();
-  }
+  route(true);
 })();
 </script>
